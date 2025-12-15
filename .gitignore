@@ -1,0 +1,19 @@
+# 编译产物和缓存
+.hvigor/
+build/
+oh_modules/
+.cxx/
+.preview/
+
+# IDE 配置
+.idea/
+*.iml
+.settings/
+.vscode/
+
+# 本地配置 (包含SDK路径，千万不能传)
+local.properties
+
+# 系统文件
+.DS_Store
+Thumbs.db
